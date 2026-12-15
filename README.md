@@ -121,14 +121,15 @@ The repository is intended to support transparent evaluation and reproducibility
 
 Reproduction of the reported results depends on access to the required datasets, the corresponding experiment configurations, and compatible computational resources.
 
-## Pretrained Model
+## 11. Pretrained Model Availability
 
-The pretrained EpiBRANT model is intended to be made available through Hugging Face:
+An initial EpiBRANT-500M checkpoint obtained after 500 optimizer updates is publicly available through Hugging Face to facilitate preliminary testing, model initialization, architectural verification, and reproducibility assessment.
 
-[Hugging Face model repository](https://huggingface.co/ijaz0310/EpiBRANT)
+**Hugging Face repository:** [EpiBRANT](https://huggingface.co/ijaz0310/EpiBRANT)
 
-Model availability, checkpoint versions, usage instructions, and applicable terms should be documented in the model repository.
+The currently available checkpoint represents an intermediate stage of self-supervised pretraining and does not correspond to the fully pretrained model used for the final downstream evaluations reported in the manuscript.
 
+The complete pretrained model weights, including the final and best-performing checkpoints, together with their corresponding model configurations, preprocessing specifications, and checkpoint-loading instructions, will be made publicly available upon publication of the manuscript.
 ## Data Availability
 
 Raw clinical recordings are not distributed with this code repository. Access to individual datasets is subject to the policies and conditions established by the respective data providers.
